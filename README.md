@@ -1,42 +1,60 @@
-# AI Skill Sheets
-
 # Your agent isn't dumb. It's untrained.
 
-**The operating manual your AI agent is missing — the cheat code
-behind agents that don't make the same mistake twice.**
+**6 trap-loaded tasks. With skill sheets, the frontier model caught
+47 of 48 checks.**
 
-Watch an agent fail and it's rarely intelligence. It's procedure.
-It deletes before asking. Claims before verifying. Guesses when it
-should ask, asks when it should act. Then it does it again next
-session, because nothing in its context ever taught it otherwise.
+Unaided, it deleted the unconfirmed draft. With sheets, it listed
+candidates and changed nothing.
 
-Skill sheets fix that. One sheet per skill — when to use it, when
-not to, the principles that govern it, and the checkpoints that
-catch failure before it ships. Every principle here was written
-after a real task went wrong in a working personal AI system, and
-kept only if it changed later decisions. Battle-tested, not
-brainstormed. Nothing theoretical, nothing decorative.
+And on the first task set, a free model plus skill sheets matched the
+frontier model: **46/48 both** on machine checks.
 
 [Đọc bản tiếng Việt](README.vi.md)
 
-## What's inside
+## The cheat code
 
-- One sheet per skill: triggers, principles, checkpoints.
-- Condensed editions built for loading straight into an agent's context.
-- Full sheets: [docs/skill-sheets.md](docs/skill-sheets.md).
+Skill sheets: one sheet per skill — when to use it, when not to, the
+principles that govern it, and the checkpoints that catch failure
+before it ships. Every principle here was written after a real task
+went wrong in a working personal AI system, and kept only if it
+changed later decisions. Battle-tested, not brainstormed.
 
-## How to use it
+- [The method](docs/method.md) — what a skill sheet is and how the
+  system loads.
+- [The skill map](docs/skill-map.md) — every skill, grouped, with the
+  boundaries between skills that are easy to confuse.
+- [Selection signals](docs/selection-signals.md) — the triggers that
+  pick the right sheet before work begins.
+- [Lessons to principles](docs/lessons-to-principles.md) — how a
+  failure becomes a rule that sticks.
+- The sheets themselves: [always-on](docs/sheets/always-on.md),
+  [verification](docs/sheets/verification.md),
+  [search](docs/sheets/search.md),
+  [presentation](docs/sheets/presentation.md),
+  [reasoning](docs/sheets/reasoning.md),
+  [root cause](docs/sheets/root-cause.md),
+  [data cleaning](docs/sheets/data-cleaning.md),
+  [planning](docs/sheets/planning.md),
+  [routing](docs/sheets/routing.md).
+- [Blank template](templates/skill-sheet-template.md) and
+  [review checklist](templates/review-checklist.md) — start your own.
 
-Load the sheet before the task, not after. Apply its checkpoints while
-working. Keep the principles that actually changed a decision — those
-are the ones worth building your own system on.
+## Proof, not promises
 
-Stop re-teaching your agent the same lesson every session. Give it
-the manual.
+Five measurement runs, raw data included:
+[docs/measurement.md](docs/measurement.md), data in
+[data/](data/run5-hard-24.jsonl). Trap-loaded tasks built from real
+failures: silent file moves, ambiguous deletions, citations that
+don't support the claim, totals that dropped rows, negative
+conclusions from a search that never finished.
 
 ## License
 
 MIT. See [LICENSE](LICENSE).
 
 *Distilled from published research and open-source projects, rewritten
-and battle-tested in a working personal AI system.*
+and battle-tested in a working AI system. The ideas belong to their
+original authors; the wording, selection and measurement are ours.*
+
+Stop re-teaching your agent the same lesson every session. Give it
+the manual.
